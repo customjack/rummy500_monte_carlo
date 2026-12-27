@@ -18,11 +18,11 @@ If you moved to a different machine, download the Git bundle and **use this bloc
 ```sh
 git clone rummy500_monte_carlo.bundle rummy500_monte_carlo
 cd rummy500_monte_carlo
-git remote set-url origin git@github.com:customjack/rummy500_monte_carlo.git
+git remote set-url origin git@github-customjack:customjack/rummy500_monte_carlo.git
 git remote -v
 ```
 
-Check that origin points to `git@github.com:customjack/rummy500_monte_carlo.git`. A bundle preserves the commits but does not transfer repository-local account settings.
+Check that origin points to `git@github-customjack:customjack/rummy500_monte_carlo.git`. A bundle preserves the commits but does not transfer repository-local account settings.
 
 ## 2. Create an empty repository
 
@@ -32,7 +32,9 @@ If the repository already exists, check its contents first. If the remote contai
 
 ## 3. Push the commits
 
-Run `ssh -T git@github.com` and confirm that GitHub greets **customjack**. If you see another username or a permission error, configure SSH to use a key registered to customjack before pushing.
+On the original machine, the SSH alias `github-customjack` selects the personal GitHub key. The default `github.com` host selects a different account. On another machine, define the same alias in `~/.ssh/config` with `HostName github.com`, `User git`, `IdentitiesOnly yes` and an `IdentityFile` pointing to your customjack key.
+
+Run `ssh -T git@github-customjack` and confirm that GitHub greets **customjack**. If you see another username or a permission error, configure SSH to use a key registered to customjack before pushing.
 
 ```sh
 git push --dry-run origin main
