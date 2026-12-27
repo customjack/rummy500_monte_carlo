@@ -1,0 +1,22 @@
+|--- hand <= 2.50
+|   |--- stock <= 24.00
+|   |   |--- stock <= 17.50
+|   |   |   |--- class: False
+|   |   |--- stock >  17.50
+|   |   |   |--- class: True
+|   |--- stock >  24.00
+|   |   |--- f_delta <= -0.88
+|   |   |   |--- class: False
+|   |   |--- f_delta >  -0.88
+|   |   |   |--- class: False
+|--- hand >  2.50
+|   |--- lead <= 102.50
+|   |   |--- f_outs <= 1.50
+|   |   |   |--- class: True
+|   |   |--- f_outs >  1.50
+|   |   |   |--- class: True
+|   |--- lead >  102.50
+|   |   |--- depth <= 2.50
+|   |   |   |--- class: False
+|   |   |--- depth >  2.50
+|   |   |   |--- class: True

@@ -1,0 +1,9 @@
+{
+  "task": "league",
+  "out": "results/league",
+  "pairs": 100,
+  "threads": 4,
+  "updates": 2,
+  "worlds": 16,
+  "training": false
+}

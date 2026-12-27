@@ -1,0 +1,431 @@
+Round 1   Scores [0, 0]   Upcard 9S
+  P1  draw stock
+  P1  discard 7S
+  P2  draw stock
+  P2  discard AC
+  P1  draw stock
+  P1  discard QH
+  P2  draw stock
+  P2  discard QS
+  P1  draw stock
+  P1  discard 5C
+  P2  pick up 5C
+  P2  meld 5C 5D 5H
+  P2  discard 7C
+  P1  pick up 7C
+  P1  meld 6C 7C 8C
+  P1  discard 8D
+  P2  draw stock
+  P2  discard TH
+  P1  draw stock
+  P1  discard 9D
+  P2  draw stock
+  P2  discard KH
+  P1  pick up KH
+  P1  meld KC KD KH
+  P1  discard TC
+  P2  draw stock
+  P2  discard 2D
+  P1  draw stock
+  P1  discard 6H
+  P2  draw stock
+  P2  discard TD
+  P1  pick up 8D TH 9D TC 2D 6H TD
+  P1  meld 8D 9D TD
+  P1  discard 6H
+  P2  draw stock
+  P2  discard AD
+  P1  draw stock
+  P1  lay off 9C on meld 2
+  P1  discard 2D
+  P2  pick up AD 2D
+  P2  meld AD 2D 3D
+  P2  discard 3H
+  P1  draw stock
+  P1  lay off 4D on meld 5
+  P1  lay off TC on meld 2
+  P1  lay off JC on meld 2
+  P1  discard TH
+Round points [95, 20]   Totals [95, 20]
+
+Round 2   Scores [95, 20]   Upcard AC
+  P2  draw stock
+  P2  meld 6C 7C 8C 9C TC
+  P2  discard KC
+  P1  draw stock
+  P1  discard AS
+  P2  draw stock
+  P2  discard TH
+  P1  draw stock
+  P1  discard 8D
+  P2  draw stock
+  P2  discard JD
+  P1  pick up JD
+  P1  meld JD QD KD
+  P1  discard 2S
+  P2  pick up AC KC AS TH 8D 2S
+  P2  meld AC 2C 3C
+  P2  discard AS
+  P1  draw stock
+  P1  discard 3H
+  P2  draw stock
+  P2  discard KC
+  P1  draw stock
+  P1  discard 3D
+  P2  draw stock
+  P2  discard TH
+  P1  pick up 3D TH
+  P1  meld 3D 4D 5D
+  P1  discard TH
+  P2  draw stock
+  P2  discard QH
+  P1  draw stock
+  P1  discard 6H
+  P2  pick up 6H
+  P2  meld 5H 6H 7H
+  P2  discard 2S
+  P1  draw stock
+  P1  discard 3S
+  P2  draw stock
+  P2  lay off 6D on meld 4
+  P2  discard 8D
+Round points [35, 65]   Totals [130, 85]
+
+Round 3   Scores [130, 85]   Upcard 3D
+  P1  draw stock
+  P1  discard 2D
+  P2  draw stock
+  P2  discard KH
+  P1  draw stock
+  P1  discard KS
+  P2  pick up 3D 2D KH KS
+  P2  meld 3C 3D 3H
+  P2  discard 2D
+  P1  draw stock
+  P1  discard 7H
+  P2  draw stock
+  P2  discard 4C
+  P1  pick up 4C
+  P1  meld 4C 4D 4S
+  P1  discard 8S
+  P2  draw stock
+  P2  meld 9S TS JS
+  P2  discard JH
+  P1  pick up 8S JH
+  P1  lay off 8S on meld 3
+  P1  discard 6S
+  P2  draw stock
+  P2  discard 9D
+  P1  draw stock
+  P1  lay off 3S on meld 1
+  P1  discard 6D
+  P2  pick up 6S 9D 6D
+  P2  meld 6D 6H 6S
+  P2  discard KS
+  P1  draw stock
+  P1  discard TC
+  P2  draw stock
+  P2  discard AC
+  P1  draw stock
+  P1  discard 9H
+  P2  draw stock
+  P2  discard AD
+  P1  draw stock
+  P1  discard JH
+  P2  draw stock
+  P2  lay off 4H on meld 2
+  P2  discard KH
+  P1  pick up JH KH
+  P1  meld JH QH KH
+  P1  discard QD
+  P2  draw stock
+  P2  discard 7D
+  P1  draw stock
+  P1  discard JD
+  P2  draw stock
+  P2  discard 8C
+  P1  draw stock
+  P1  lay off QS on meld 3
+  P1  discard 8D
+Round points [65, 50]   Totals [195, 135]
+
+Round 4   Scores [195, 135]   Upcard 7S
+  P2  draw stock
+  P2  discard KH
+  P1  draw stock
+  P1  discard JH
+  P2  draw stock
+  P2  discard KC
+  P1  pick up KC
+  P1  meld AC QC KC
+  P1  discard AS
+  P2  draw stock
+  P2  discard KS
+  P1  draw stock
+  P1  discard 2C
+  P2  draw stock
+  P2  discard JD
+  P1  draw stock
+  P1  discard AH
+  P2  pick up AH
+  P2  meld AH 2H 3H
+  P2  discard 3S
+  P1  draw stock
+  P1  discard 3D
+  P2  draw stock
+  P2  discard 5C
+  P1  pick up AS KS 2C JD 3S 3D 5C
+  P1  meld AS 2S 3S
+  P1  discard KS
+  P2  draw stock
+  P2  discard 6H
+  P1  pick up 6H
+  P1  meld 6H 7H 8H
+  P1  discard 2C
+  P2  draw stock
+  P2  lay off 5H on meld 4
+  P2  discard QH
+  P1  pick up KH JH KS 2C QH
+  P1  meld JH QH KH
+  P1  discard KS
+  P2  draw stock
+  P2  discard 7D
+  P1  draw stock
+  P1  discard 2C
+  P2  draw stock
+  P2  discard 9C
+  P1  draw stock
+  P1  discard 5C
+  P2  draw stock
+  P2  discard 4C
+  P1  pick up 2C 9C 5C 4C
+  P1  meld 2C 3C 4C
+  P1  lay off 5C on meld 6
+  P1  discard JD
+  P2  draw stock
+  P2  discard QS
+  P1  draw stock
+  P1  discard JS
+  P2  pick up QS JS
+  P2  meld 9S TS JS QS
+  P2  discard TD
+Round points [95, 55]   Totals [290, 190]
+
+Round 5   Scores [290, 190]   Upcard 2S
+  P1  draw stock
+  P1  discard 2H
+  P2  draw stock
+  P2  discard AH
+  P1  draw stock
+  P1  discard TC
+  P2  draw stock
+  P2  discard JC
+  P1  draw stock
+  P1  discard 5H
+  P2  pick up 5H
+  P2  meld 5D 5H 5S
+  P2  discard TH
+  P1  draw stock
+  P1  discard 2C
+  P2  pick up 2S 2H AH TC JC TH 2C
+  P2  meld 2C 2H 2S
+  P2  discard AH
+  P1  draw stock
+  P1  discard AD
+  P2  draw stock
+  P2  discard AC
+  P1  pick up AH AD AC
+  P1  meld AC AD AH AS
+  P1  discard 7C
+  P2  draw stock
+  P2  lay off 2D on meld 2
+  P2  discard 3S
+  P1  draw stock
+  P1  lay off 5C on meld 1
+  P1  discard 7D
+  P2  draw stock
+  P2  meld 9C TC JC
+  P2  discard TH
+  P1  draw stock
+  P1  discard TD
+  P2  draw stock
+  P2  lay off QC on meld 4
+  P2  discard 4H
+  P1  draw stock
+  P1  discard TS
+  P2  pick up TH TD 4H TS
+  P2  meld TD TH TS
+  P2  discard 4H
+  P1  draw stock
+  P1  discard 9S
+  P2  draw stock
+  P2  discard 8H
+  P1  draw stock
+  P1  discard JH
+  P2  draw stock
+  P2  discard QH
+  P1  pick up JH QH
+  P1  meld JH QH KH
+  P1  discard KS
+  P2  draw stock
+  P2  discard 6D
+  P1  pick up 7D 4H 9S 8H KS 6D
+  P1  meld 6D 7D 8D
+  P1  discard KS
+  P2  draw stock
+  P2  lay off 9D on meld 7
+  P2  discard 6S
+  P1  draw stock
+  P1  discard 9S
+  P2  draw stock
+  P2  discard 7S
+  P1  draw stock
+  P1  discard 8H
+  P2  draw stock
+  P2  discard 9H
+  P1  pick up 9S 7S 8H 9H
+  P1  meld 7S 8S 9S
+  P1  discard 8H
+  P2  pick up 6S 8H
+  P2  lay off 6S on meld 8
+  P2  discard 6H
+  P1  draw stock
+  P1  lay off KC on meld 4
+  P1  discard 3D
+  P2  draw stock
+  P2  discard KD
+  P1  draw stock
+  P1  discard JS
+  P2  draw stock
+  P2  discard 3H
+  P1  pick up 3S KS 6H 3D KD JS 3H
+  P1  meld 3D 3H 3S
+  P1  discard JS
+  P2  draw stock
+  P2  discard 8H
+  P1  draw stock
+  P1  discard KD
+  P2  draw stock
+  P2  discard JD
+  P1  draw stock
+  P1  discard KS
+  P2  draw stock
+  P2  discard 4C
+  P1  pick up 4C
+  P1  meld 4C 4H 4S
+  P1  discard 6H
+  P2  draw stock
+  P2  lay off 4D on meld 10
+  P2  discard QD
+Round points [150, 115]   Totals [440, 305]
+
+Round 6   Scores [440, 305]   Upcard 5S
+  P2  draw stock
+  P2  meld KC KD KH
+  P2  meld JC JD JS
+  P2  discard 2C
+  P1  draw stock
+  P1  meld TC TD TS
+  P1  discard 2H
+  P2  draw stock
+  P2  discard 8S
+  P1  draw stock
+  P1  discard 6C
+  P2  draw stock
+  P2  discard AC
+  P1  draw stock
+  P1  discard 5C
+  P2  draw stock
+  P2  discard 7C
+  P1  pick up 6C AC 5C 7C
+  P1  meld 5C 6C 7C
+  P1  discard AC
+  P2  draw stock
+  P2  discard 3H
+  P1  pick up 2H 8S AC 3H
+  P1  meld 2H 3H 4H
+  P1  discard AC
+  P2  draw stock
+  P2  lay off JH on meld 2
+  P2  discard 4S
+Round points [40, 70]   Totals [480, 375]
+
+Round 7   Scores [480, 375]   Upcard 6C
+  P1  draw stock
+  P1  discard TC
+  P2  pick up 6C TC
+  P2  meld 4C 5C 6C
+  P2  discard 5H
+  P1  draw stock
+  P1  discard 5D
+  P2  draw stock
+  P2  discard 4H
+  P1  draw stock
+  P1  discard 4S
+  P2  draw stock
+  P2  discard QH
+  P1  draw stock
+  P1  discard QS
+  P2  draw stock
+  P2  discard 8C
+  P1  pick up QH QS 8C
+  P1  meld QC QH QS
+  P1  meld 8C 8D 8S
+  P1  discard 9D
+  P2  draw stock
+  P2  discard TC
+  P1  draw stock
+  P1  discard TD
+  P2  pick up TC TD
+  P2  meld TC TD TH
+  P2  discard 9H
+  P1  draw stock
+  P1  discard 2C
+  P2  draw stock
+  P2  discard 4D
+  P1  pick up 4H 4S 9D 9H 2C 4D
+  P1  meld 4D 4H 4S
+  P1  discard 9D
+  P2  draw stock
+  P2  discard JC
+  P1  draw stock
+  P1  lay off TS on meld 4
+  P1  discard 9H
+  P2  draw stock
+  P2  discard 6S
+  P1  draw stock
+  P1  discard KH
+  P2  draw stock
+  P2  discard JS
+  P1  draw stock
+  P1  meld 2C 2D 2H
+  P1  discard AH
+  P2  draw stock
+  P2  lay off 2S on meld 6
+  P2  discard 9S
+  P1  pick up 9D JC 9H 6S KH JS AH 9S
+  P1  meld 9D 9H 9S
+  P1  discard KH
+  P2  draw stock
+  P2  discard 3D
+  P1  draw stock
+  P1  lay off 3C on meld 1
+  P1  discard 6S
+  P2  draw stock
+  P2  discard 5S
+  P1  pick up 5H 5D KH 3D 6S 5S
+  P1  meld 5D 5H 5S
+  P1  discard 3D
+  P2  draw stock
+  P2  lay off 7C on meld 1
+  P2  discard 7S
+  P1  draw stock
+  P1  discard KH
+  P2  draw stock
+  P2  discard 6H
+  P1  draw stock
+  P1  discard AH
+  P2  draw stock
+  P2  lay off 8H on meld 3
+  P2  discard JD
+Round points [65, 60]   Totals [545, 435]

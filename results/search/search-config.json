@@ -1,0 +1,9 @@
+{
+  "task": "search",
+  "out": "results/search",
+  "pairs": 2,
+  "threads": 4,
+  "updates": 6,
+  "worlds": 16,
+  "training": false
+}

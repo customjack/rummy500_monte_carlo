@@ -1,0 +1,16 @@
+{
+  "cycles": [],
+  "mixture": {
+    "adaptive": 0.0,
+    "aggressive": 0.0,
+    "conceal": 0.0,
+    "defensive": 0.0,
+    "greedy": 0.0,
+    "probability": 0.0,
+    "random": 0.0,
+    "response-0": 0.0,
+    "response-1": 1.0,
+    "rush": 0.0,
+    "value": 0.0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "task": "compare-ppo",
+  "out": "results/ppo-study",
+  "pairs": 4,
+  "threads": 4,
+  "updates": 2,
+  "worlds": 16,
+  "training": false
+}

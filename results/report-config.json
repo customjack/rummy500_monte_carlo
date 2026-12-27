@@ -1,0 +1,9 @@
+{
+  "task": "report",
+  "out": "results",
+  "pairs": 500,
+  "threads": 4,
+  "updates": 6,
+  "worlds": 32,
+  "training": true
+}
