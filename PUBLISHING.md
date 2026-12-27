@@ -1,6 +1,6 @@
 # Publish Rummy 500 to customjack
 
-The local branch is `main`. Its four commits include the code, tests, report, supporting results and a manual GitHub Pages workflow. Build products, caches and neural checkpoints are excluded. The report is a self-contained snapshot. Running simulations does not refresh the HTML.
+The local branch is `main`. Its commits include the code, tests, report, supporting results and a manual GitHub Pages workflow. Build products, caches and neural checkpoints are excluded. The report is a self-contained snapshot. Running simulations does not refresh the HTML.
 
 ## 1. Open the project
 
@@ -9,20 +9,20 @@ On the original machine, use the existing repository.
 ```sh
 cd /home/jack/python_projects/rummy500_monte_carlo
 git status
-git log --oneline -4
+git log --oneline
 git remote -v
 ```
 
-If you moved to a different machine, download the Git bundle and **use this block instead** from the folder containing the bundle. The bundle holds all four commits.
+If you moved to a different machine, download the Git bundle and **use this block instead** from the folder containing the bundle. The bundle holds the full commit history.
 
 ```sh
 git clone rummy500_monte_carlo.bundle rummy500_monte_carlo
 cd rummy500_monte_carlo
-git remote set-url origin https://github.com/customjack/rummy500_monte_carlo.git
+git remote set-url origin git@github.com:customjack/rummy500_monte_carlo.git
 git remote -v
 ```
 
-Check that origin points to `https://github.com/customjack/rummy500_monte_carlo.git`. A bundle preserves the commits but does not transfer repository-local account settings.
+Check that origin points to `git@github.com:customjack/rummy500_monte_carlo.git`. A bundle preserves the commits but does not transfer repository-local account settings.
 
 ## 2. Create an empty repository
 
@@ -32,7 +32,7 @@ If the repository already exists, check its contents first. If the remote contai
 
 ## 3. Push the commits
 
-Use the **customjack** account when Git requests credentials. A browser sign-in on github.com can differ from the identity used by Git. With the optional GitHub CLI, run `gh auth status` to check, then `gh auth switch --hostname github.com --user customjack` if that account is already connected. Otherwise use `gh auth login --hostname github.com --git-protocol https --web` and choose customjack. Use `gh auth setup-git` if you want Git to use those credentials.
+Run `ssh -T git@github.com` and confirm that GitHub greets **customjack**. If you see another username or a permission error, configure SSH to use a key registered to customjack before pushing.
 
 ```sh
 git push --dry-run origin main
