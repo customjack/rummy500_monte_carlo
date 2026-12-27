@@ -1,0 +1,13 @@
+*.so
+build/
+*.egg-info/
+__pycache__/
+.*cache/
+.hypothesis/
+results/
+.venv/
+
+*.bundle
+*.pt
+.env
+.env.*
